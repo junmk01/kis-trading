@@ -1,0 +1,22 @@
+# 자격증명 / 토큰 — 절대 커밋 금지
+.env
+.kis_token.json
+
+# 산출물
+*.csv
+*.png
+backtest_results.csv
+
+# 상태 DB
+*.db
+*.db-wal
+*.db-shm
+
+# 운영 로그 (종목명·주문·손익 등 — 공개 저장소 제외)
+logs/
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
